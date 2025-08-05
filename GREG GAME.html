@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>greg</title>
+  <style>
+    body {
+      background: black;
+      color: white;
+      font-family: Courier New;
+      padding: 20px;
+    }
+    .choice {
+      margin-top: 20px;
+      display: block;
+      color: red;
+      text-decoration: underline;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div id="reverberation">
+    <h1>The Soul</h1>
+    <b>As your Soul melds with the great expanse of reality, you feel not all go quiet. You feel a subtle reverberation of your soul... no... not your soul... the whole expanse it has melded into. The reverberation grows from a whisper to a great thunderous droning of the dark expanse. The reverberation reaches a crescendo so high it seems the very fabric of this soul smothering void is tearing at the seams. Bright jagged letters flare before your existence. They read:</b>
+    <span class="choice" onclick="nextvoid(1)">Allow your Soul to reverberate along with the darkness</span>
+    <span class="choice" onclick="nextvoid(2)">Resist the reverberations</span>
+  </div>
+
+  <script>
+    // Function to replace the current scene
+    function nextvoid(id) {
+      const container = document.getElementById("reverberation");
+      container.innerHTML = scenes[id];
+    }
+
+    // All scenes go here
+    const scenes = {
+      1: `<h1>The quaking</h1>
+          <p>
+            yes... quaking. Not the indefatigable reverberations, but void-wracking quakes that crack rifts of fiery light in the blackness. The flaming tongues spew towards you in a flood of hellish cosmic bile.
+            <br><br>
+            <div style="text-align:center;">He who hopes to live wails<br><br>But he who knows his fate is silent</div>
+          </p>
+          <span class="choice" onclick="nextvoid(3)">Wail</span>
+          <span class="choice" onclick="nextvoid(4)">Stay silent</span>`,
+
+      2: `<h1>The melting</h1>
+          <p>
+            The void melts away, but your Soul does not go with it. Your Soul remains frozen.
+            <br><br>
+            <div style="text-align:center;">
+              Agni the caveman was found frozen in a glacier in Siberia. John Markowic, the lead researcher claims Agni was holding a large chunk of metal carved with strange symbols.<br><br>
+              The sun rose. The frost melted. The sun set.
+            </div>
+          </p>
+          <span class="choice" onclick="nextvoid(5)">Stay Frozen</span>
+          <span class="choice" onclick="nextvoid(6)">Call on the sun to thaw you out</span>`,
+
+      3: `<h1>Echoes</h1><p>Your cry echoes. Echoes off... something. Something there.</p>`,
+
+      4: `<h1>Swallowed</h1><p>You are swallowed by the darkness. Your soul is gone.</p>`,
+
+      5: `<h1>Trapped</h1><p>You awake. But you do not thaw. You see, hear, feel, feel the human pain and cold and dread. But you are frozen in blackness.</p>`,
+
+      6: `<h1>Burning</h1><p>The darkness, like shimmering black oil, burns as hot and strong as the sun. Your soul is turned to smoke. But smoke is ultimately swept away by the wind, just as your soul is swept away by the darkness that remains.</p>`
+    };
+  </script>
+</body>
+</html>
